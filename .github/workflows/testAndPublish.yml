@@ -520,6 +520,9 @@ jobs:
     env:
       uv-arch: ${{ matrix.arch == 'x64' && 'x86_64' || 'x86' }}
     steps:
+    - name: 'Workaround for OneDrive popup in windows-11-arm'
+      if: matrix.runner == 'windows-11-arm'
+      run: taskkill /f /im onedrive.exe
     - parallel:
         - name: Checkout cached build
           uses: actions/cache/restore@v6
