@@ -1,3 +1,10 @@
+## 2026-11-27 17:09 (auto) -- windows-11-arm 20261115.219 (win11-vs2026-arm64 family) [RETEST after build-break fix]
+- Previously tested image: 20261112.217 (confirmed prod, served all 10 arm jobs cleanly on 2026-11-17 run 44104308638). 20261115.219 was targeted on 2026-11-21 but never actually reached/served -- blocked by repo-wide build break nvaccess/nvda#21174. Re-targeting the same image now that the break is fixed.
+- Release status at trigger time: prerelease=False, published 2026-11-17 22:22:40 UTC (10.79 days old) -- long since rolled out. Newer release 20261123.225 (published 2026-11-24 11:01:47 UTC, 3.21 days old) still prerelease=True -- skipped per rollout gate; candidate for next run once rolled out.
+- Build-break check: nvaccess/nvda#21174 (eSpeak compat header vs MSVC 18.12 / VS toolset 18.12) is now CLOSED (closed 2026-11-24), fixed by #21179 "Fix espeak compile" (commit 24e664da29). Confirmed present in branch history after the origin/master merge below, so the Build NVDA step should no longer fail for this reason.
+- Branch update: merged leonard/try-testOnArm (prek auto-fix mangled the log again; restored clean version); merged origin/master (advanced, includes #21179 eSpeak fix plus unrelated changes: new winBindings/_utils.py, several new/removed unit tests, markdownTranslate test suite removed, az locale docs added)
+- CI run: <url -- fill in after it starts>
+- Result: pending
 ## 2026-11-21 09:41 (auto) -- windows-11-arm 20261115.219 (win11-vs2026-arm64 family)
 - Previously tested image: 20261112.217 (confirmed prod, served all 10 arm jobs cleanly on 2026-11-17 run 44104308638)
 - Release status at trigger time: prerelease=False, published 2026-11-17 22:22:40 UTC (3.43 days old at detection) -- already flagged as rolled out; no override needed.
