@@ -1,3 +1,9 @@
+## 2026-12-11 13:50 (auto) -- windows-11-arm win11-vs2026-arm64/20261207.238
+- Previously tested image: 20261127.230 (served all 11 arm jobs cleanly on 2026-12-05, run 47496595335; all FAILED focus-theft, except l10n cancelled)
+- Release status at trigger time: prerelease=True, published 2026-12-08 12:56:55 UTC (3 days old at trigger) -- informational only, NOT a gate (per standing rule: prerelease flag has lagged real pool rollout repeatedly since 2026-09-09; not treated as a hard stop)
+- Branch update: merged leonard/try-testOnArm (prek auto-fix mangled the log again; restored clean version); merged origin/master (advanced, 14 commits / 15 files, incl. keyboardHandler.py, installer.py, config/__init__.py, oneCore.py changes and new unit tests)
+- CI run: pending
+- Result: pending
 ## 2026-12-05 08:xx (auto, corrected detection rule) -- windows-11-arm win11-vs2026-arm64/20261127.230
 - Previously tested image: 20261123.225 (served all 11 arm jobs on 2026-11-27, run 46031241756; all FAILED focus-theft)
 - Release status at trigger time: prerelease=True, published 2026-12-01 18:21:01 UTC (3.57 days old at trigger) -- informational only, NOT a gate (detection rule changed today: the prerelease flag has lagged real pool rollout on every one of 5 prior checks since 2026-09-09, so we no longer wait for it to flip)
